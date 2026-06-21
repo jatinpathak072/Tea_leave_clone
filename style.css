@@ -37,6 +37,7 @@
   --text-light-blk: #222121e7;
   --text-muted: #d6d4d199;
   --text-light: #e6e5e5;
+  --text-off-white: #F3F1E5;
 
   /* Brand */
   --bg-blue: #2A2857;
@@ -45,15 +46,23 @@
 
   /* Accent Colors */
   --accent-orange: #F26412;
+  --accent-orange-dark: #EA6D44;
   --accent-orange-light: #FF7F31;
+
   --accent-yellow: #FFB500;
   --accent-yellow-light: #FFD265;
+
   --accent-green: #73BC25;
   --accent-green-light: #ABDF74;
+
   --accent-purple: #C790DB;
   --accent-purple-light: #D9C2E1;
+
   --accent-cyan: #C0DBFF;
   --accent-cyan-light: #C1E4F8;
+
+  --accent-sky: #DAEAFF;
+  --accent-sky-hover: #98C2F8;
 
   /* Cards */
   --card-orange: #FFD884;
@@ -66,9 +75,21 @@
   --sec8-bg: #9F6429;
   --sec8-card: #FFCB96;
 
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 2rem;
+
   /* Utility */
   --padding: 1rem;
   --gap: 1.8rem;
+}
+
+.label-tag{
+  display: inline-block;
+  border-radius: var(--radius-sm);
+  text-transform: uppercase;
+  transform: rotate(-3deg);
 }
 
 * {
@@ -94,7 +115,7 @@ nav{
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   grid-template-areas: "header-left header-center header-right";
-  padding: 0.5rem var(--padding);
+  padding: var(--radius-sm) var(--padding);
   background-color: var(--bg-whitish);
   border: 1px solid var(--border-clr);
   border-radius: var(--padding);
@@ -203,7 +224,7 @@ nav{
 }
 
 #sec-1{
-  padding: 0rem 1rem;
+  padding: 0rem var(--padding);
   position: relative;
   height: 95vh;
   width: 100%;
@@ -238,7 +259,7 @@ nav{
 }
 
 .hero-text button{
-  padding: 1rem 4rem ;
+  padding: var(--padding) 4rem ;
   border: none;
   border-radius: 2rem;
   background: var(--bg-blue);
@@ -352,13 +373,11 @@ nav{
 }
 
 .top-head span{
-  transform: rotate(-3deg);
-  padding: 0rem 0.2rem;
-  border-radius: 10px;
-  border: 1px solid var(--border-clr);
-  background-color: var(--card-pink);
+  background-color: #DAAEEA;
   font-size: clamp(2rem,5vw,3rem);
-  text-transform: uppercase;
+  border: 1px solid var(--border-clr);
+  padding: 0 10px;
+  border-radius: var(--padding);
   font-family: midnight;
 }
 
@@ -393,7 +412,7 @@ nav{
   display: flex;
   justify-content: space-between;
   width: 100%;
-  padding: 1rem;
+  padding: var(--padding);
   position: absolute;
   top: 2%;
 }
@@ -416,7 +435,7 @@ nav{
   display: inline-flex;
   align-items: center;
   flex-direction: column;
-  padding: 0.5rem 1rem;
+  padding: 0.5rem var(--padding);
   border-radius: 1rem;
   border: 1px solid var(--border-clr);
 }
@@ -429,7 +448,7 @@ nav{
 }
 
 .left-card .img-content{
-  padding: 1rem 0rem;
+  padding: var(--padding) 0rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -456,10 +475,6 @@ nav{
 
 .cyan{
   background-color: var(--card-green);
-}
-
-.blue{
-  background-color: var(--accent-cyan-light);
 }
 
 .btm-btn{
@@ -492,15 +507,12 @@ nav{
 }
 
 #sec-4 .sec4-head span{
-    font-size: 3rem;
-    background-color: var(--accent-orange-light);
-    font-family: midnight;
-    display: inline-block; 
-    border-radius: 0.5rem;
-    border: 1px solid var(--border-clr);
-    padding: 0px 10px; 
-    text-transform: uppercase;
-    transform: rotate(-3deg);
+  background-color: var(--accent-orange-light);
+  font-size: clamp(2rem,5vw,3rem);
+  border: 1px solid var(--border-clr);
+  padding: 0 10px;
+  border-radius: var(--padding);
+  font-family: midnight;
 }
 
 #sec-4 .sec4-head h1{
@@ -525,7 +537,7 @@ nav{
   letter-spacing: -.005em;
   background-color: transparent;
   border: 1px solid var(--border-clr);
-  border-radius: 1rem;
+  border-radius: var(--radius-md);
   outline: none;
 }
 
@@ -547,10 +559,10 @@ nav{
 }
 
 .sec4-btn button{
-  padding: 1rem 2rem;
+  padding: var(--padding) 2rem;
   font-size: clamp(1.5rem, 4vw,1.9rem);
   font-family: reckless;
-  border-radius: 1rem;
+  border-radius: var(--radius-md);
   border: 1px solid var(--border-clr);
   background-color: #DAEAFF;
   cursor: pointer;
@@ -584,15 +596,12 @@ nav{
 }
 
 .sec5-head span{
-  font-size: 3rem;
   background-color: var(--accent-cyan-light);
-  font-family: midnight;
-  display: inline-block; 
-  border-radius: 0.5rem;
+  font-size: clamp(2rem,5vw,3rem);
   border: 1px solid var(--border-clr);
-  padding: 0px 10px; 
-  text-transform: uppercase;
-  transform: rotate(-3deg);
+  padding: 0 10px;
+  border-radius: var(--padding);
+  font-family: midnight;
 }
 
 .sec5-title{
@@ -642,7 +651,7 @@ nav{
 }
 
 .sec5-block {
-  padding: 1rem; 
+  padding: var(--padding); 
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -698,15 +707,12 @@ nav{
 }
 
 .sec6-head span{
-  font-size: clamp(2rem, 8vw,3rem);
   background-color: var(--accent-green);
-  font-family: midnight;
-  display: inline-block; 
-  border-radius: 0.5rem;
+  font-size: clamp(2rem,5vw,3rem);
   border: 1px solid var(--border-clr);
-  padding: 0px 10px; 
-  text-transform: uppercase;
-  transform: rotate(-3deg);
+  padding: 0 10px;
+  border-radius: var(--padding);
+  font-family: midnight;
 }
 
 .sec6-head p{
@@ -714,7 +720,7 @@ nav{
   color: var(--text-light-blk);
   font-weight: 800;
   font-size: 3.5rem;
-  font-family: recless;
+  font-family: reckless;
   font-weight: 100;
   width: 70%;
 }
@@ -737,7 +743,7 @@ nav{
   display: flex;
   flex-direction: column;
   padding: 0.5rem;
-  border-radius: 1rem;
+  border-radius: var(--radius-md);
   font-family: reckless;
 }
 
@@ -764,12 +770,12 @@ nav{
   display: flex;
   align-items: center;
   min-height: 20%;
-  border-radius: 1rem;
+  border-radius: var(--radius-md);
   border: 1px solid var(--border-clr);
 }
 
 .card-txt{
-  padding: 1rem;
+  padding: var(--padding);
   display: flex;
   justify-content: space-between;
   text-transform: uppercase;
@@ -782,7 +788,7 @@ nav{
 
 .card-txt button{
   padding: 0.2rem 1.5rem;
-  border-radius: 2rem;
+  border-radius: var(--radius-lg);
   border: none;
   background-color: var(--bg-whitish);
   font-size: clamp(1.2rem,8vw,1.4rem);
@@ -809,7 +815,7 @@ nav{
 }
 
 .dark-red{
-  background-color: #EA6D44;
+  background-color: var(--accent-orange-dark);
 }
 
 .green{
@@ -837,7 +843,7 @@ nav{
 }
 
 .blue{
-  background-color: var(--bg-blue);
+  background-color: var(--accent-cyan-light);
 }
 
 .lgt-green{
@@ -888,9 +894,9 @@ nav{
 }
 
 .sec7-desc button{
-  padding: 1rem 2rem;
+  padding: var(--padding) 2rem;
   font-size: clamp(1.3rem, 8vw,1.5rem);
-  border-radius: 2rem;
+  border-radius: var(--radius-lg);
   border: none;
   background-color: var(--bg-whitish);
   transition: all 0.3s ease;
@@ -906,7 +912,7 @@ nav{
   min-height: 100vh;
   width: 100%;
   background-color: var(--sec8-bg);
-  padding: 1rem;
+  padding: var(--padding);
 }
 
 .sec8-head{
@@ -918,15 +924,12 @@ nav{
 }
 
 .sec8-head span{
-  font-size: clamp(1rem, 8vw, 3rem);
   background-color: var(--sec8-card);
-  font-family: midnight;
-  display: inline-block; 
-  border-radius: 0.5rem;
+  font-size: clamp(2rem,5vw,3rem);
   border: 1px solid var(--border-clr);
-  padding: 0px 10px; 
-  text-transform: uppercase;
-  transform: rotate(-3deg);
+  padding: 0 10px;
+  border-radius: var(--padding);
+  font-family: midnight;
 }
 
 .sec8-head h1{
@@ -934,7 +937,7 @@ nav{
   text-transform: uppercase;
   font-family: midnight;
   color: var(--white);
-  padding: 1rem 0;
+  padding: var(--padding) 0;
 }
 
 .sec8-head p{
@@ -950,13 +953,13 @@ nav{
   display: flex;
   align-items: center;
   padding: 0rem 2rem;
-  border-radius: 1rem;
+  border-radius: var(--radius-md);
   border: 1px solid var(--border-clr);
 }
 
 .left-arrow{
   background-color: var(--white);
-  padding: 1rem;
+  padding: var(--padding);
   border-radius: 50%;
   border: 1px solid var(--border-clr);
   transition: all 0.5s ease;
@@ -983,19 +986,17 @@ nav{
 }
 
 .sec8-img-desc span{
-  font-size: 3rem;
-  background-color: var(--sec8-card);
-  font-family: midnight;
-  display: inline-block; 
-  border-radius: 0.5rem;
+  background-color: var(--sec8-bg);
+  color: var(--sec8-card);
+  font-size: clamp(2rem,5vw,3rem);
   border: 1px solid var(--border-clr);
-  padding: 0px 10px; 
-  text-transform: uppercase;
-  transform: rotate(-3deg);
+  padding: 0 10px;
+  border-radius: var(--padding);
+  font-family: midnight;
 }
 
 .sec8-img-desc h1{
-  padding: 1rem 0rem;
+  padding: var(--padding) 0rem;
   font-size: 5rem;
   font-family: reckless;
   font-weight: 100;
@@ -1010,7 +1011,7 @@ nav{
 }
 
 .sec8-img-desc button{
-  padding: 1rem 3rem;
+  padding: var(--padding) 3rem;
   font-size: 1.2rem;
   border-radius: 2rem;
   border: none;
@@ -1026,10 +1027,11 @@ nav{
 
 .right-arrow{
   background-color: var(--white);
-  padding: 1rem;
+  padding: var(--padding);
   border-radius: 50%;
   border: 1px solid var(--border-clr);
   transition: all 0.5s ease;
+  z-index: 9;
 }
 
 .arrow:hover{
@@ -1053,16 +1055,12 @@ nav{
 }
 
 .sec9-head span{
-  font-size: clamp(1rem, 8vw, 3rem);
   background-color: var(--accent-yellow);
-  color: var(--black);
-  font-family: midnight;
-  display: inline-block; 
-  border-radius: 0.5rem;
+  font-size: clamp(2rem,5vw,3rem);
   border: 1px solid var(--border-clr);
-  padding: 0px 10px; 
-  text-transform: uppercase;
-  transform: rotate(-3deg);
+  padding: 0 10px;
+  border-radius: var(--padding);
+  font-family: midnight;
 }
 
 .sec9-head p{
@@ -1091,7 +1089,7 @@ nav{
 .sec9-card{
   height: 450px;
   width: clamp(250px, 80vw, 350px);
-  border-radius: 1rem;
+  border-radius: var(--radius-md);
   overflow: hidden;
   border: 1px solid var(--border-clr);
   flex-shrink: 0;
@@ -1130,6 +1128,7 @@ nav{
   top: 5%;
   border: 1px solid var(--border-clr);
   border-radius: 5px;
+  z-index: 999;
 }
 
 .sec9-card .top img{
@@ -1143,7 +1142,7 @@ nav{
   height: 20%;
   width: 100%;
   background-color: #C0DBFF;
-  padding: 1rem;
+  padding: var(--padding);
 }
 
 .sec9-card .btm p{
@@ -1161,7 +1160,7 @@ nav{
 }
 
 .sec9-btn button{
-  padding: 1rem 3rem;
+  padding: var(--padding) 3rem;
   font-size: 1.5rem;
   border: none;
   background-color: var(--bg-blue);
@@ -1193,7 +1192,7 @@ nav{
   flex-direction: column;
   justify-content: space-evenly;
   padding: 2rem 3rem;
-  border-radius: 1rem;
+  border-radius: var(--radius-md);
   width: 30%;
   height: 80vh;
   background-color: var(--accent-orange);
@@ -1220,7 +1219,7 @@ nav{
 
 .sec10-btm button{
   padding: 0.8rem 4rem;
-  border-radius: 2rem;
+  border-radius: var(--radius-lg);
   border: none;
   background-color: var(--bg-whitish);
   font-size: 1rem;
@@ -1287,7 +1286,7 @@ footer{
 }
 
 .inp-btm button{
-  padding: 1rem 4rem;
+  padding: var(--padding) 4rem;
   font-size: 1rem;
   border-radius: 2rem;
   background-color: var(--bg-blue);
@@ -1361,7 +1360,7 @@ footer{
 
 .ftr-center .list{
   text-decoration: none;
-  padding: 1rem 0rem;
+  padding: var(--padding) 0rem;
 }
 
 .ftr-center .list li{
@@ -1463,7 +1462,7 @@ footer{
   #sec-1 .hero-text {
     left: 0;
     bottom: 2.5rem;
-    padding: 0 1rem;
+    padding: 0rem var(--padding);
   }
 
   .hero-text h1{
@@ -1564,7 +1563,7 @@ footer{
   }
 
   .sec5-para p{
-    width: 60%;
+    width: 65%;
   }
 
   .sec5-btm button{
@@ -1572,7 +1571,7 @@ footer{
   }
 
   .image-container {
-    width: 70;
+    width: 70%;
     height: auto;
   }
   
@@ -1627,7 +1626,7 @@ footer{
     align-items: center;
     justify-content: center;
     padding: 2rem;
-    background-color: #2A2857;
+    background-color: var(--bg-blue);
     color: var(--bg-whitish);
     text-align: center;
   }
@@ -1642,10 +1641,10 @@ footer{
 
   .sec8-btm{
     min-height: 25vh;
-    background-color: #FFCB96;
+    background-color: var(--sec8-card);
     display: flex;
     flex-direction: column;
-    border-radius: 1rem;
+    border-radius: var(--radius-md);
     border: 1px solid var(--border-clr);
   }
 
@@ -1660,19 +1659,19 @@ footer{
   .sec8-img{
     width: 50%;
     position: relative;
-    height: 350px;
+    height: 300px;
   }
   
   .sec8-img img{
     position: absolute;
     top: -20%;
-    right: -20%;
+    right: -50%;
     height: 100%;
   }
 
   .sec8-head{
     min-height: 50vh;
-    padding: 0rem 1rem;
+    padding: 0rem var(--padding);
     text-align: center;
   }
 
@@ -1682,7 +1681,7 @@ footer{
   }
 
   .sec8-head p{
-    padding-bottom: 1rem;
+    padding-bottom: var(--padding);
   }
 
   .sec8-head span{
@@ -1693,7 +1692,7 @@ footer{
     display: flex;
     justify-content: space-between;
     flex-direction: row;
-    padding: 0rem 1rem;
+    padding: 0rem var(--padding);
   }
 
   .sec9-head-text{
@@ -1761,7 +1760,7 @@ footer{
 .sec10-btm button{
   width: 100%;
   padding: 0.8rem 4rem;
-  border-radius: 2rem;
+  border-radius: var(--radius-lg);
   border: none;
   background-color: var(--bg-whitish);
   font-size: 1rem;
@@ -1798,7 +1797,7 @@ footer{
 
 .inp-btm input{
   width: 100%;
-  padding: 1rem 4rem 1rem 1.25rem;
+  padding: var(--padding) 4rem var(--padding) 1.25rem;
   font-size: 1rem;
   line-height: 1.15em;
   letter-spacing: -.005em;
@@ -1809,7 +1808,7 @@ footer{
 }
 
 .inp-btm button{
-  padding: 1rem 4rem;
+  padding: var(--padding) 4rem;
   font-size: 1rem;
   width: 100%;
   border-radius: 2rem;
@@ -1828,7 +1827,7 @@ footer{
 }
 
 .rgt-links{
-  width: 40%;
+  width: 50%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1837,5 +1836,16 @@ footer{
 
 .ftr-btm{
   text-align: center;
+}
+
+.sec5-title h1{
+  width: 100%;
+}
+
+.sec9-card .top{
+  height: 80%;
+}
+.sec9-card{
+  height: 400px;
 }
 }
